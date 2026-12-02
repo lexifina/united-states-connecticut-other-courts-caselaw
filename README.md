@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Connecticut
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Connecticut, United States, which global-law reads at `united-states/connecticut-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Connecticut, United States, which global-law reads at `united-states/connecticut/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Connecticut in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 6,855 decisions from 1764-03-01 to the end of the source (Conn. Supp., Conn. Cir. Ct., Root, Kirby, Day, Conn., Colo. L. Rep.).
